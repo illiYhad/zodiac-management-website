@@ -1,0 +1,38 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "albert",
+  "host",
+  "literata"
+ ],
+ "moments": [
+  {
+   "id": "picture-develops",
+   "at": "2026-11-16T00:21:29.686Z",
+   "seed": "b66dbdbf"
+  }
+ ],
+ "photos": [
+  {
+   "trade": "studio",
+   "draft": true,
+   "lead": "c734",
+   "ids": [
+    "c734",
+    "d88",
+    "c823",
+    "c826"
+   ],
+   "sections": [
+    "hero",
+    "work",
+    "work",
+    "work",
+    "detail"
+   ],
+   "seed": "avtkew",
+   "at": "2026-11-16T00:21:29.815Z"
+  }
+ ]
+}
