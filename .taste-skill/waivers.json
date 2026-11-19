@@ -1,7 +1,0 @@
-[
-  {
-    "check": "phone-number",
-    "target": "section#enquiry",
-    "reason": "The client brief explicitly provides the real company telephone number 02-050-6449 to display on the website."
-  }
-]
